@@ -7,7 +7,7 @@
     <atom:link href="https://brettkoenig.github.io/daily-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright><![CDATA[Brett Koenig]]></copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 12:15:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:00:42 GMT</lastBuildDate>
     <itunes:author><![CDATA[Brett Koenig]]></itunes:author>
     <itunes:summary><![CDATA[Daily AI content. A mix of authentic content explaining the use of AI tools, and some AI generated content.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,20 @@
     <itunes:category text="Technology"/>
     <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
     <image><url>https://brettkoenig.github.io/daily-ai-podcast/cover.jpg</url><title><![CDATA[Daily.ai]]></title><link>https://brettkoenig.github.io/daily-ai-podcast/</link></image>
+    <item>
+      <title><![CDATA[Andrew Jackson: The Life and Legacy of America's Seventh President]]></title>
+      <description><![CDATA[<p>Explore the presidency of Andrew Jackson, who served from 1829 to 1837. This episode covers his rise to national prominence, major domestic policies, key global events during his tenure, and how historians evaluate his complex legacy.</p>]]></description>
+      <link>https://brettkoenig.github.io/daily-ai-podcast/</link>
+      <guid isPermaLink="false">podcast-maker-360bf755777a</guid>
+      <dc:creator><![CDATA[Brett Koenig]]></dc:creator>
+      <pubDate>Thu, 17 Dec 2026 13:00:42 GMT</pubDate>
+      <enclosure url="https://brettkoenig.github.io/daily-ai-podcast/episodes/2026-12-17-andrew-jackson-the-life-and-legacy-of-america-s-seventh-pres.mp3" length="1751085" type="audio/mpeg"/>
+      <itunes:summary><![CDATA[<p>Explore the presidency of Andrew Jackson, who served from 1829 to 1837. This episode covers his rise to national prominence, major domestic policies, key global events during his tenure, and how historians evaluate his complex legacy.</p>]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:03:39</itunes:duration>
+      <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title><![CDATA[How xQc Accidentally Became the Face of Vibe Coding]]></title>
       <description><![CDATA[<p>Discover how streaming superstar xQc became the unexpected poster child for AI vibe coding. We break down what vibe coding actually means, why his chaotic approach went viral, and what this shift reveals about the future of software development.</p>]]></description>
