@@ -7,7 +7,7 @@
     <atom:link href="https://brettkoenig.github.io/daily-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright><![CDATA[Brett Koenig]]></copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 13:00:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:00:46 GMT</lastBuildDate>
     <itunes:author><![CDATA[Brett Koenig]]></itunes:author>
     <itunes:summary><![CDATA[Daily AI content. A mix of authentic content explaining the use of AI tools, and some AI generated content.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,20 @@
     <itunes:category text="Technology"/>
     <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
     <image><url>https://brettkoenig.github.io/daily-ai-podcast/cover.jpg</url><title><![CDATA[Daily.ai]]></title><link>https://brettkoenig.github.io/daily-ai-podcast/</link></image>
+    <item>
+      <title><![CDATA[Martin Van Buren: The Eighth President and the Panic of 1837]]></title>
+      <description><![CDATA[<p>Explore the presidency of Martin Van Buren, the eighth president of the United States. Learn how he built the modern party system, navigated the severe economic Panic of 1837, and managed delicate foreign crises. Discover how modern presidential historians evaluate his controversial four years in office.</p>]]></description>
+      <link>https://brettkoenig.github.io/daily-ai-podcast/</link>
+      <guid isPermaLink="false">podcast-maker-36553fe868be</guid>
+      <dc:creator><![CDATA[Brett Koenig]]></dc:creator>
+      <pubDate>Fri, 18 Dec 2026 13:00:46 GMT</pubDate>
+      <enclosure url="https://brettkoenig.github.io/daily-ai-podcast/episodes/2026-12-18-martin-van-buren-the-eighth-president-and-the-panic-of-1837.mp3" length="1662573" type="audio/mpeg"/>
+      <itunes:summary><![CDATA[<p>Explore the presidency of Martin Van Buren, the eighth president of the United States. Learn how he built the modern party system, navigated the severe economic Panic of 1837, and managed delicate foreign crises. Discover how modern presidential historians evaluate his controversial four years in office.</p>]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:03:28</itunes:duration>
+      <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title><![CDATA[Andrew Jackson: The Life and Legacy of America's Seventh President]]></title>
       <description><![CDATA[<p>Explore the presidency of Andrew Jackson, who served from 1829 to 1837. This episode covers his rise to national prominence, major domestic policies, key global events during his tenure, and how historians evaluate his complex legacy.</p>]]></description>
