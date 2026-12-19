@@ -7,7 +7,7 @@
     <atom:link href="https://brettkoenig.github.io/daily-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright><![CDATA[Brett Koenig]]></copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 13:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:01:00 GMT</lastBuildDate>
     <itunes:author><![CDATA[Brett Koenig]]></itunes:author>
     <itunes:summary><![CDATA[Daily AI content. A mix of authentic content explaining the use of AI tools, and some AI generated content.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,20 @@
     <itunes:category text="Technology"/>
     <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
     <image><url>https://brettkoenig.github.io/daily-ai-podcast/cover.jpg</url><title><![CDATA[Daily.ai]]></title><link>https://brettkoenig.github.io/daily-ai-podcast/</link></image>
+    <item>
+      <title><![CDATA[William Henry Harrison: The 9th President's 31-Day Legacy]]></title>
+      <description><![CDATA[<p>Explore the life and presidency of William Henry Harrison, the ninth president of the United States. Learn about his rise from frontier general to the White House, the events of his month-long term, and how historians view his brief tenure.</p>]]></description>
+      <link>https://brettkoenig.github.io/daily-ai-podcast/</link>
+      <guid isPermaLink="false">podcast-maker-bad3b577adfa</guid>
+      <dc:creator><![CDATA[Brett Koenig]]></dc:creator>
+      <pubDate>Sat, 19 Dec 2026 13:00:59 GMT</pubDate>
+      <enclosure url="https://brettkoenig.github.io/daily-ai-podcast/episodes/2026-12-19-william-henry-harrison-the-9th-president-s-31-day-legacy.mp3" length="1618605" type="audio/mpeg"/>
+      <itunes:summary><![CDATA[<p>Explore the life and presidency of William Henry Harrison, the ninth president of the United States. Learn about his rise from frontier general to the White House, the events of his month-long term, and how historians view his brief tenure.</p>]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:03:22</itunes:duration>
+      <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title><![CDATA[Martin Van Buren: The Eighth President and the Panic of 1837]]></title>
       <description><![CDATA[<p>Explore the presidency of Martin Van Buren, the eighth president of the United States. Learn how he built the modern party system, navigated the severe economic Panic of 1837, and managed delicate foreign crises. Discover how modern presidential historians evaluate his controversial four years in office.</p>]]></description>
