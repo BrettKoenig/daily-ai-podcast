@@ -7,7 +7,7 @@
     <atom:link href="https://brettkoenig.github.io/daily-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright><![CDATA[Brett Koenig]]></copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 13:00:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:01:00 GMT</lastBuildDate>
     <itunes:author><![CDATA[Brett Koenig]]></itunes:author>
     <itunes:summary><![CDATA[Daily AI content. A mix of authentic content explaining the use of AI tools, and some AI generated content.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,20 @@
     <itunes:category text="Technology"/>
     <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
     <image><url>https://brettkoenig.github.io/daily-ai-podcast/cover.jpg</url><title><![CDATA[Daily.ai]]></title><link>https://brettkoenig.github.io/daily-ai-podcast/</link></image>
+    <item>
+      <title><![CDATA[James K. Polk: The Presidency of the Eleventh US President Explained]]></title>
+      <description><![CDATA[<p>Discover the administration of James K. Polk, the eleventh president of the United States who served from 1845 to 1849. Learn about his rise as a dark horse candidate, his major accomplishments, the Mexican-American War, and how historians evaluate his impactful four-year term.</p>]]></description>
+      <link>https://brettkoenig.github.io/daily-ai-podcast/</link>
+      <guid isPermaLink="false">podcast-maker-f79101220634</guid>
+      <dc:creator><![CDATA[Brett Koenig]]></dc:creator>
+      <pubDate>Tue, 22 Dec 2026 13:01:00 GMT</pubDate>
+      <enclosure url="https://brettkoenig.github.io/daily-ai-podcast/episodes/2026-12-22-james-k-polk-the-presidency-of-the-eleventh-us-president-exp.mp3" length="1756653" type="audio/mpeg"/>
+      <itunes:summary><![CDATA[<p>Discover the administration of James K. Polk, the eleventh president of the United States who served from 1845 to 1849. Learn about his rise as a dark horse candidate, his major accomplishments, the Mexican-American War, and how historians evaluate his impactful four-year term.</p>]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:03:40</itunes:duration>
+      <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title><![CDATA[John Tyler: Succession, Diplomacy, and the Tenth President]]></title>
       <description><![CDATA[<p>Explore the pivotal administration of John Tyler, the tenth president of the United States. Learn how his unexpected ascension defined the rules of presidential succession and shaped early American foreign policy. Discover the key domestic battles, international events, and historical assessments surrounding his term.</p>]]></description>
