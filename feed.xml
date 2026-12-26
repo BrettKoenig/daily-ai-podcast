@@ -7,7 +7,7 @@
     <atom:link href="https://brettkoenig.github.io/daily-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright><![CDATA[Brett Koenig]]></copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 13:00:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:59:12 GMT</lastBuildDate>
     <itunes:author><![CDATA[Brett Koenig]]></itunes:author>
     <itunes:summary><![CDATA[Daily AI content. A mix of authentic content explaining the use of AI tools, and some AI generated content.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,20 @@
     <itunes:category text="Technology"/>
     <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
     <image><url>https://brettkoenig.github.io/daily-ai-podcast/cover.jpg</url><title><![CDATA[Daily.ai]]></title><link>https://brettkoenig.github.io/daily-ai-podcast/</link></image>
+    <item>
+      <title><![CDATA[Beyond the US Market: Smart Strategies to Diversify Your Investments]]></title>
+      <description><![CDATA[<p>Learn how to expand your portfolio beyond the US stock market with proven diversification strategies. Discover the role of international equities, bonds, real estate, and automated rebalancing. Build a resilient investment plan that protects your wealth against market downturns.</p>]]></description>
+      <link>https://brettkoenig.github.io/daily-ai-podcast/</link>
+      <guid isPermaLink="false">podcast-maker-9c0437a693ba</guid>
+      <dc:creator><![CDATA[Brett Koenig]]></dc:creator>
+      <pubDate>Sat, 26 Dec 2026 12:59:12 GMT</pubDate>
+      <enclosure url="https://brettkoenig.github.io/daily-ai-podcast/episodes/2026-12-26-beyond-the-us-market-smart-strategies-to-diversify-your-inve.mp3" length="1823277" type="audio/mpeg"/>
+      <itunes:summary><![CDATA[<p>Learn how to expand your portfolio beyond the US stock market with proven diversification strategies. Discover the role of international equities, bonds, real estate, and automated rebalancing. Build a resilient investment plan that protects your wealth against market downturns.</p>]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:03:48</itunes:duration>
+      <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title><![CDATA[Franklin Pierce: The 14th President and a Nation Divided]]></title>
       <description><![CDATA[<p>Explore the presidency of Franklin Pierce, the fourteenth president of the United States. In this episode, we examine his unexpected path to the White House, his key legislative decisions, and the major domestic and global events that defined his term from 1853 to 1857.</p>]]></description>
