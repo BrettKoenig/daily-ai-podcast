@@ -7,7 +7,7 @@
     <atom:link href="https://brettkoenig.github.io/daily-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright><![CDATA[Brett Koenig]]></copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 13:18:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:00:25 GMT</lastBuildDate>
     <itunes:author><![CDATA[Brett Koenig]]></itunes:author>
     <itunes:summary><![CDATA[Daily AI content. A mix of authentic content explaining the use of AI tools, and some AI generated content.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,20 @@
     <itunes:category text="Technology"/>
     <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
     <image><url>https://brettkoenig.github.io/daily-ai-podcast/cover.jpg</url><title><![CDATA[Daily.ai]]></title><link>https://brettkoenig.github.io/daily-ai-podcast/</link></image>
+    <item>
+      <title><![CDATA[How Much Do Americans Spend on Kids for Christmas?]]></title>
+      <description><![CDATA[<p>Discover how much the average American parent really spends on each child for Christmas. We break down the actual survey numbers, explore how age and social pressure drive up costs, and share three simple strategies to avoid holiday debt without losing the magic.</p>]]></description>
+      <link>https://brettkoenig.github.io/daily-ai-podcast/</link>
+      <guid isPermaLink="false">podcast-maker-7c89dc9cf75d</guid>
+      <dc:creator><![CDATA[Brett Koenig]]></dc:creator>
+      <pubDate>Mon, 28 Dec 2026 13:00:25 GMT</pubDate>
+      <enclosure url="https://brettkoenig.github.io/daily-ai-podcast/episodes/2026-12-28-how-much-do-americans-spend-on-kids-for-christmas.mp3" length="1668141" type="audio/mpeg"/>
+      <itunes:summary><![CDATA[<p>Discover how much the average American parent really spends on each child for Christmas. We break down the actual survey numbers, explore how age and social pressure drive up costs, and share three simple strategies to avoid holiday debt without losing the magic.</p>]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:03:28</itunes:duration>
+      <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title><![CDATA[How to Start Investing in Real Estate and Farmland Today]]></title>
       <description><![CDATA[<p>Want to build long-term wealth with tangible assets like rental properties and fertile acreage? In this episode, we break down actionable strategies for beginners looking to enter real estate and farmland investing. You will learn low-barrier entry techniques, essential due diligence steps, and how to create lasting passive cash flow.</p>]]></description>
