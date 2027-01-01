@@ -7,7 +7,7 @@
     <atom:link href="https://brettkoenig.github.io/daily-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright><![CDATA[Brett Koenig]]></copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 13:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:00:17 GMT</lastBuildDate>
     <itunes:author><![CDATA[Brett Koenig]]></itunes:author>
     <itunes:summary><![CDATA[Daily AI content. A mix of authentic content explaining the use of AI tools, and some AI generated content.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,20 @@
     <itunes:category text="Technology"/>
     <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
     <image><url>https://brettkoenig.github.io/daily-ai-podcast/cover.jpg</url><title><![CDATA[Daily.ai]]></title><link>https://brettkoenig.github.io/daily-ai-podcast/</link></image>
+    <item>
+      <title><![CDATA[I Bonds vs TIPS: How US Government Inflation Protection Really Works]]></title>
+      <description><![CDATA[<p>Learn the key differences between Series I Savings Bonds and Treasury Inflation-Protected Securities. We break down how each calculates inflation, their strict rules and lockup periods, the hidden tax surprises, and how to decide which one fits your money. For education only, not financial advice.</p>]]></description>
+      <link>https://brettkoenig.github.io/daily-ai-podcast/</link>
+      <guid isPermaLink="false">podcast-maker-4e1bb41e8376</guid>
+      <dc:creator><![CDATA[Brett Koenig]]></dc:creator>
+      <pubDate>Fri, 01 Jan 2027 13:00:17 GMT</pubDate>
+      <enclosure url="https://brettkoenig.github.io/daily-ai-podcast/episodes/2027-01-01-i-bonds-vs-tips-how-us-government-inflation-protection-reall.mp3" length="3636909" type="audio/mpeg"/>
+      <itunes:summary><![CDATA[<p>Learn the key differences between Series I Savings Bonds and Treasury Inflation-Protected Securities. We break down how each calculates inflation, their strict rules and lockup periods, the hidden tax surprises, and how to decide which one fits your money. For education only, not financial advice.</p>]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:07:35</itunes:duration>
+      <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title><![CDATA[US Treasuries Explained: How Bills, Notes, and Bonds Really Work]]></title>
       <description><![CDATA[<p>Learn how lending money to the US government works through Treasury bills, notes, and bonds. We break down auctions, direct purchases versus brokerages, the inverse relationship with interest rates, and how investors can actually lose money. For education only, not financial advice.</p>]]></description>
