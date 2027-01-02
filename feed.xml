@@ -7,7 +7,7 @@
     <atom:link href="https://brettkoenig.github.io/daily-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright><![CDATA[Brett Koenig]]></copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 13:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:00:21 GMT</lastBuildDate>
     <itunes:author><![CDATA[Brett Koenig]]></itunes:author>
     <itunes:summary><![CDATA[Daily AI content. A mix of authentic content explaining the use of AI tools, and some AI generated content.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,20 @@
     <itunes:category text="Technology"/>
     <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
     <image><url>https://brettkoenig.github.io/daily-ai-podcast/cover.jpg</url><title><![CDATA[Daily.ai]]></title><link>https://brettkoenig.github.io/daily-ai-podcast/</link></image>
+    <item>
+      <title><![CDATA[Private Credit Explained: Direct Lending Funds, High Yields, and True Risks]]></title>
+      <description><![CDATA[<p>Learn how private credit works, how direct lending funds generate income, and what happens when borrowers default. We break down access, fees, taxes, and liquidity so you can decide if being the bank makes sense for you. For education only, not financial advice.</p>]]></description>
+      <link>https://brettkoenig.github.io/daily-ai-podcast/</link>
+      <guid isPermaLink="false">podcast-maker-9c9a299ca83e</guid>
+      <dc:creator><![CDATA[Brett Koenig]]></dc:creator>
+      <pubDate>Sat, 02 Jan 2027 13:00:21 GMT</pubDate>
+      <enclosure url="https://brettkoenig.github.io/daily-ai-podcast/episodes/2027-01-02-private-credit-explained-direct-lending-funds-high-yields-an.mp3" length="4062381" type="audio/mpeg"/>
+      <itunes:summary><![CDATA[<p>Learn how private credit works, how direct lending funds generate income, and what happens when borrowers default. We break down access, fees, taxes, and liquidity so you can decide if being the bank makes sense for you. For education only, not financial advice.</p>]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:08:28</itunes:duration>
+      <itunes:image href="https://brettkoenig.github.io/daily-ai-podcast/cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title><![CDATA[I Bonds vs TIPS: How US Government Inflation Protection Really Works]]></title>
       <description><![CDATA[<p>Learn the key differences between Series I Savings Bonds and Treasury Inflation-Protected Securities. We break down how each calculates inflation, their strict rules and lockup periods, the hidden tax surprises, and how to decide which one fits your money. For education only, not financial advice.</p>]]></description>
